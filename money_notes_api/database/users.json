@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1784345175694,
+    "name": "Budi Santoso",
+    "username": "budi",
+    "email": "budi@gmail.com",
+    "password": "$2a$10$fDcrnkmUCDxEbl0wp/b8kuhVoeZZigh9o8tLiF74Tus9OrH9MGwBi",
+    "created_at": "2026-07-18T03:26:15.694Z"
+  },
+  {
+    "id": 1786083631572,
+    "name": "budih",
+    "username": "budih",
+    "email": "budih@gmail.com",
+    "password": "$2a$10$yVC9afj0sorPLwrYTf0jY.ra/Nmjk231ulfVu1x.PH.dnhxOyJ86K",
+    "created_at": "2026-08-07T06:20:31.572Z"
+  },
+  {
+    "id": 1786083697687,
+    "name": "vian",
+    "username": "vian",
+    "email": "vian@gmail.com",
+    "password": "$2a$10$yCnso.YMAG.T5wYLsrVcROPu4AzFVshwbhy0AWWYXKnsz/DzcabnK",
+    "created_at": "2026-08-07T06:21:37.687Z"
+  }
+]
